@@ -3,6 +3,7 @@
 [![Profile views of tahaviw](https://gitshine.com/views/tahaviw?style=badge)](https://gitshine.com/widgets)
 
 - 🌱 I'm learning Express.js
+-    Curious by nature, relentless by choice, and always building something beyond what I know today.
 
 ## Tech I use
 
